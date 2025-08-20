@@ -1,0 +1,57 @@
+@import "modules/isite/mixins";
+@import "modules/isite/theme-color";
+@import "modules/isite/header-category-menu";
+@import "modules/isite/social";
+@import "modules/isite/lists-component";
+@import "modules/isite/filters/tree";
+@import "modules/isite/filters/checkbox";
+@import "modules/isite/owl-carousel-component";
+@import "modules/isite/edit-link";
+@import "modules/isite/category-list";
+@import "modules/isite/item-list";
+@import "modules/isite/buttons";
+@import "modules/isite/filters/autocomplete";
+@import "modules/isite/multi-lang";
+
+@import "modules/iblog/timeline";
+@import "modules/idocs/category";
+@import "modules/idocs/document";
+
+#privateDocumentsAll{
+  .head{
+    border: 1px solid #eee;
+    .title-description, .size, .downloaded, .download{
+      padding: 15px;
+    }
+    .title-description, .size, .downloaded{
+      border-right: 1px solid #eee;
+    }
+    .size, .downloaded, .download{
+      
+      text-align: center;
+    }
+  }
+  .document-list{
+    width: 100%;
+    margin-right: 15px;
+    margin-left: 15px;
+  }
+}
+#publicDocumentsAll{
+  .no-items{
+    display: none;
+  }
+}
+@import "modules/iprofile/profile";
+@import "modules/iprofile/menu";
+
+
+.single-media-video {
+  @media screen and (max-width: 576px) {
+    width: 100%;
+  }
+}
+
+.content-single-image {
+  display: contents;
+}
